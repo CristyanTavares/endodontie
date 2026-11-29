@@ -66,7 +66,7 @@
   }
 
   function loadVercelAnalytics() {
-    if (analyticsLoaded) return;
+    if (analyticsLoaded || document.querySelector('script[src*="/_vercel/insights/script.js"]')) return;
     analyticsLoaded = true;
     window.va = window.va || function () {
       (window.vaq = window.vaq || []).push(arguments);
